@@ -12,7 +12,7 @@ For farmers and agriculturalists who face the hurdle of distinguishing and acces
  
 ![image](https://github.com/user-attachments/assets/4fdb3b14-289b-44fb-9ab4-8c117de703a0)
 
-
+![image](https://github.com/user-attachments/assets/c10c37dc-cd15-4b74-9cba-204a75ca09a8)
 
 # Language and Tools
 ## Programming languages and Frameworks
