@@ -12,15 +12,15 @@ For farmers and agriculturalists who face the hurdle of distinguishing and acces
  
 ![image](https://github.com/user-attachments/assets/4fdb3b14-289b-44fb-9ab4-8c117de703a0)
 
-![image](https://github.com/user-attachments/assets/c10c37dc-cd15-4b74-9cba-204a75ca09a8)
 
 
 # Language and Tools
 ## Programming languages and Frameworks
 ![image](https://github.com/user-attachments/assets/c7d747ac-9413-444e-bb2c-7173d3524980)
-![https://streamlit.io/](https://images.app.goo.gl/CKGUjsxmy1b2Z3RU8)
+
 ## Tools
 ![image](https://github.com/user-attachments/assets/d24b4147-fbd7-45f8-8595-89912ac21167)
+![https://streamlit.io/](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Tools/Streamlit.png)
 
 # CS691 Deliverables
 ## Presentations (Sprint Reviews)
