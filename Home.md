@@ -17,10 +17,10 @@ For farmers and agriculturalists who face the hurdle of distinguishing and acces
 # Language and Tools
 ## Programming languages and Frameworks
 ![image](https://github.com/user-attachments/assets/c7d747ac-9413-444e-bb2c-7173d3524980)
+![https://streamlit.io/](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Tools/Streamlit.png)
 
 ## Tools
 ![image](https://github.com/user-attachments/assets/d24b4147-fbd7-45f8-8595-89912ac21167)
-![https://streamlit.io/](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Tools/Streamlit.png)
 
 # CS691 Deliverables
 ## Presentations (Sprint Reviews)
