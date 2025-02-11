@@ -1,6 +1,3 @@
-Welcome to the 2025S-SALAAR wiki!
-
-
 # 2025S-SALAAR( plant Leaf disease detection )
 It causes immense losses in agriculture, and the earlier a plant disease is found, the better the chances for minimizing damages. 
 The classical methods of disease detection are usually slow, not effective, and expensive, especially in large-scale farming.
@@ -19,6 +16,12 @@ For farmers and agriculturalists who face the hurdle of distinguishing and acces
 
 
 # Language and Tools
+## Programming languages and Frameworks
+![image](https://github.com/user-attachments/assets/f186b585-8d9f-4df7-82d8-9c7adb6afbf9)
+
+## Tools
+![image](https://github.com/user-attachments/assets/d24b4147-fbd7-45f8-8595-89912ac21167)
+
 # CS691 Deliverables
 ## Presentations (Sprint Reviews)
 ### Sprint 0
