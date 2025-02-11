@@ -29,10 +29,7 @@ https://www.mysql.com/
 
 
 ## Tools & Frame Works
-![image](https://github.com/user-attachments/assets/71020df3-1ffa-4444-bf3e-8628c9515b6e)
-![image](https://github.com/user-attachments/assets/29f61cf3-a46f-4578-8b2d-093c49f475bf)
-![image](https://github.com/user-attachments/assets/ea4d439f-b591-47de-90f8-eb6c863412b2)
-![image](https://github.com/user-attachments/assets/811ee3bf-4f56-424e-935f-f9725ca44a8f)
+
 
 
 
@@ -44,6 +41,23 @@ https://www.mysql.com/
 1b)Pdf File For Presentation 0 - https://paceuniversity-my.sharepoint.com/:p:/r/personal/mm99806n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7B13D00CC0-A3E2-4BA7-ADFA-15235972C0D2%7D&file=Plant%20leaf%20Disease%20detection%20Using%20CNN%20and%20TensorFlow.pptx&action=edit&mobileredirect=true
 
 ## Sprint Planning
+Sprint  0 Goals
+
+Plant Leaf Disease Detection project organization is Sprint 0’s goal. The main targets are:
+
+Completing team formation and role allocation.
+
+Creating a Git account and initializing the project skeleton.
+
+Configuring Jira for Agile project management.
+
+Setting up development and testing environment.
+
+Creating epics, user stories, and tasks for a sprint.
+
+Implementing Agile practices such as pair programming, continuous testing, and feedback.
+
+Recording and uploading an introductory presentation
 
 
 
