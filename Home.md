@@ -1,4 +1,4 @@
-# 2025S-SALAAR( plant Leaf disease detection )
+* * # 2025S-SALAAR( plant Leaf disease detection )
 It causes immense losses in agriculture, and the earlier a plant disease is found, the better the chances for minimizing damages. 
 The classical methods of disease detection are usually slow, not effective, and expensive, especially in large-scale farming.
 This area has been evolved with AI: using computer vision and machine learning, the detection of diseases has been done much quicker and more effectively.
@@ -41,7 +41,7 @@ https://www.mysql.com/
 1b)Pdf File For Presentation 0 - https://paceuniversity-my.sharepoint.com/:p:/r/personal/mm99806n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7B13D00CC0-A3E2-4BA7-ADFA-15235972C0D2%7D&file=Plant%20leaf%20Disease%20detection%20Using%20CNN%20and%20TensorFlow.pptx&action=edit&mobileredirect=true
 
 ## Sprint Planning
-Sprint  0 Goals
+# 1. Sprint  0  Goals
 
 Plant Leaf Disease Detection project organization is Sprint 0’s goal. The main targets are:
 
@@ -58,6 +58,79 @@ Creating epics, user stories, and tasks for a sprint.
 Implementing Agile practices such as pair programming, continuous testing, and feedback.
 
 Recording and uploading an introductory presentation
+
+
+# 2. Team Members & Roles
+
+Name	Role
+
+Manoj	Scrum Master
+
+Sai Priya	Team Lead - Frontend
+
+Paul	Sr. Frontend Developer
+
+Naga Lakshmi	Jr. Frontend Developer
+
+Arupula Nikitha	Frontend QA
+
+Krishana Kishore	Sr. Backend Developer & Lead
+
+Gopi Krishna	Jr. Backend Developer
+
+Karthik	Backend QA
+
+
+# 3. Key Deliverables
+
+Project Setup:
+
+Designed Branching Policy and Set Up Git Repo
+
+Overviewed project folder structure for frontend and backend
+
+Create a Jira board and define workflows to be used for tracking purpose.
+
+Epics defined, user stories and early backlog.
+
+Setting up the Development & Testing Environment:
+
+Initialised React project for frontend.
+
+Backend structure implementation based on (team’s decision).
+
+Configured testing frameworks
+
+Agile Process Implementation:
+
+Daily Scrum calls 10:00 PM
+
+Adopted pair programming for efficient knowledge transfer.
+
+Implemented continuous feedback loops via peer reviews
+
+Presentation & Documentation:
+
+Video presentation one: An introductory video
+
+Sprint 0 documentation uploaded to Git
+
+The team demonstrated the preliminary project to classmates for a peer-to-peer review and feedback session.
+
+# 4. Difficulties and Solutions
+
+Problem-Solving Put into practice
+Adoption of Agile is initially challenging. Agile training was given, and expectations were made explicit.
+Delays in setting up the environment Senior developers were assigned to mentor junior members.
+Providing efficient cooperation For openness, a shared Jira board and daily check-ins were used.
+Integration of CI/CD and testing Code reviews and automated testing were first implemented in early 
+
+# 5. Conclusion and Upcoming Actions
+Sprint 0 was effective in laying a solid development foundation. Sprint 1's future priorities will be:
+
+constructing the fundamental disease detection machine learning model.
+constructing the first user interface for the front end.
+integrating the cloud for scalability.
 
 
 
