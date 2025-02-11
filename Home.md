@@ -39,9 +39,9 @@ https://www.mysql.com/
 # CS691 Deliverables
 ## Presentations (Sprint Reviews)
 ### Sprint 0
-1a) Video Presentation Deliverable 0 -
+1a) Video Presentation Deliverable 0 -https://www.youtube.com/watch?v=e1zTK1pQ6UU
 
-1b)Pdf File For Presentation 0 - 
+1b)Pdf File For Presentation 0 - https://paceuniversity-my.sharepoint.com/:p:/r/personal/mm99806n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7B13D00CC0-A3E2-4BA7-ADFA-15235972C0D2%7D&file=Plant%20leaf%20Disease%20detection%20Using%20CNN%20and%20TensorFlow.pptx&action=edit&mobileredirect=true
 
 ## Sprint Planning
 
