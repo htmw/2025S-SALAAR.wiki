@@ -16,7 +16,17 @@ For farmers and agriculturalists who face the hurdle of distinguishing and acces
 
 
 # Languages
-![image](https://github.com/user-attachments/assets/c7d747ac-9413-444e-bb2c-7173d3524980)
+![image](https://github.com/user-attachments/assets/57525a1a-b830-44c6-bdbf-395a7d92f0b5)
+Python
+A versatile, high-level programming language.
+https://www.python.org/
+
+![image](https://github.com/user-attachments/assets/e81b22c6-4c2a-46e1-bdee-643f47db9317)
+MySQL
+My SQL Cluster enables users to meet the database challenges of next generation
+https://www.mysql.com/
+
+
 
 ## Tools & Frame Works
 ![image](https://github.com/user-attachments/assets/71020df3-1ffa-4444-bf3e-8628c9515b6e)
