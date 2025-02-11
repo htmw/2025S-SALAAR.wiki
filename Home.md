@@ -17,9 +17,7 @@ For farmers and agriculturalists who face the hurdle of distinguishing and acces
 
 # Language and Tools
 ## Programming languages and Frameworks
-![image](https://github.com/user-attachments/assets/f186b585-8d9f-4df7-82d8-9c7adb6afbf9)
-![image](https://github.com/user-attachments/assets/9d249297-2fa0-4c2d-bea5-b03484f8c7a7)
-
+![image](https://github.com/user-attachments/assets/40440a58-75bf-42e3-80cd-8fa4c6162825)
 ## Tools
 ![image](https://github.com/user-attachments/assets/d24b4147-fbd7-45f8-8595-89912ac21167)
 
