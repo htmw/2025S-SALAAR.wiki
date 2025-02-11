@@ -9,7 +9,7 @@ The challenge to detect diseases remains unfruitful due to problems regarding ba
 Project helps the farmers to decide the better pesticide to be used for the farm with some clear and concise analysis done By Us​.
 For farmers and agriculturalists who face the hurdle of distinguishing and accessing treatment for plant leaf pathogens, the plant leaf disease detection application is a plant bug detection tool powered by machine learning that detects and categorically diagnoses plant ailments from leaf photographs. Unlike traditional inspection methods or straightforward image analyzing mobile applications, our application offers the means to provide a broader plant disease diagnostic scope, resulting in faster actions and enabling users to take action more effectively rather than protecting crops.
 # Team Members
-![Manoj](https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Manoj.jpg)  
+![](https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Manoj.jpg)  
 ![](https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Krishna%20Kishore.jpg)   
 ![](https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Gopi%20krishna.jpg)   
 ![](https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Karthik.jpg)    
