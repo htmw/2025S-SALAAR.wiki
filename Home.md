@@ -29,6 +29,44 @@ https://www.mysql.com/
 
 
 ## Tools & Frame Works
+![image](https://github.com/user-attachments/assets/49af1fc2-0205-4f98-9176-ad64ce693dc3)
+Visual Studio Code for Development https://code.visualstudio.com/
+
+![image](https://github.com/user-attachments/assets/6ad34e57-df9a-4214-9fe6-bb97361355e4)
+TensorFlow is a software library for 
+machine learning and 
+artificial intelligence. 
+https://www.tensorflow.org/
+
+![image](https://github.com/user-attachments/assets/07c3785a-2453-4c18-847c-3484bbecf481)
+Scikit-learn is probably the most useful
+ library for machine learning in Python.
+https://scikit-learn.org/stable/
+
+![image](https://github.com/user-attachments/assets/601b054b-fc59-4a47-95be-1fc8a7c8f614)
+Stream lit For building interactive 
+web applications.
+https://streamlit.io/
+
+![image](https://github.com/user-attachments/assets/cdfc483a-7940-4321-ad84-07f6c4fccda1)
+Jira for project management and issue tracking
+[https://www.atlassian.com](https://www.atlassian.com/software/jira)
+
+![image](https://github.com/user-attachments/assets/ef32b5a9-fd71-4a96-a105-4421fe71690a)
+Anaconda for Python-based machine learning IDE
+https://www.anaconda.com/
+
+![image](https://github.com/user-attachments/assets/c417d360-074f-483e-95d6-6255525499be)
+Allows developers to create, store, manage, and share their code
+https://github.com/
+
+![image](https://github.com/user-attachments/assets/3d3ed882-9d78-427a-83ca-85d2984667c4)
+Working together is easier
+with Microsoft Teams
+https://www.microsoft.com/en-us/microsoft-teams/group-chat-software
+
+
+
 
 
 
