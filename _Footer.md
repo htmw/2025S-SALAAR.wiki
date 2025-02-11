@@ -12,7 +12,8 @@ For farmers and agriculturalists who face the hurdle of distinguishing and acces
  
 ![image](https://github.com/user-attachments/assets/e75773f1-5557-448c-82bb-02bc43242d6d)
 
-![image](https://github.com/user-attachments/assets/3b40cbf1-4655-430a-aa83-fc55992efa73)
+![image](https://github.com/user-attachments/assets/6838c20e-8af4-4265-9bfc-99898a8b751b)
+
 
 # Language and Tools
 # CS691 Deliverables
