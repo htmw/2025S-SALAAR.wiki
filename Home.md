@@ -14,19 +14,24 @@ For farmers and agriculturalists who face the hurdle of distinguishing and acces
 
 ![image](https://github.com/user-attachments/assets/c10c37dc-cd15-4b74-9cba-204a75ca09a8)
 
-# Language and Tools
-## Programming languages and Frameworks
-![image](https://github.com/user-attachments/assets/d27660b2-dc31-45ad-a6e7-c90054591ad4)
 
-## Tools
-![image](https://github.com/user-attachments/assets/d24b4147-fbd7-45f8-8595-89912ac21167)
+# Languages
+![image](https://github.com/user-attachments/assets/c7d747ac-9413-444e-bb2c-7173d3524980)
+
+## Tools & Frame Works
+![image](https://github.com/user-attachments/assets/71020df3-1ffa-4444-bf3e-8628c9515b6e)
+![image](https://github.com/user-attachments/assets/29f61cf3-a46f-4578-8b2d-093c49f475bf)
+![image](https://github.com/user-attachments/assets/ea4d439f-b591-47de-90f8-eb6c863412b2)
+![image](https://github.com/user-attachments/assets/811ee3bf-4f56-424e-935f-f9725ca44a8f)
+
+
 
 # CS691 Deliverables
 ## Presentations (Sprint Reviews)
 ### Sprint 0
-1a)
+1a) Video Presentation Deliverable 0 -
 
-1b)
+1b)Pdf File For Presentation 0 - 
 
 ## Sprint Planning
 
