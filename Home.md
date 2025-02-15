@@ -8,9 +8,19 @@ This area has been evolved with AI: using computer vision and machine learning, 
 While most ML models, such as K-means and SVM, perform poorly in these complex environments, deep learning methods, especially CNNs, have definitely improved the situation of disease detection by automatically learning image features.
 Apple plants are quite susceptible to many diseases, like scab and rust; hence, early detection is very essential for protection against quality and yield losses. 
 The challenge to detect diseases remains unfruitful due to problems regarding background clutter and variable pattern presentation of diseases. 
-# Project Description
-Project helps the farmers to decide the better pesticide to be used for the farm with some clear and concise analysis done By Us​.
-For farmers and agriculturalists who face the hurdle of distinguishing and accessing treatment for plant leaf pathogens, the plant leaf disease detection application is a plant bug detection tool powered by machine learning that detects and categorically diagnoses plant ailments from leaf photographs. Unlike traditional inspection methods or straightforward image analyzing mobile applications, our application offers the means to provide a broader plant disease diagnostic scope, resulting in faster actions and enabling users to take action more effectively rather than protecting crops.
+# Project Features : 
+	Key Plant Leaf Disease Detection App Features:
+
+•	**AI-Driven Disease Detection** – Identifies plant disease using CNN-based deep learning.
+
+•	**Image-Based Real-Time Diagnosis** – Farmers can upload leaf images for real-time disease diagnosis.
+
+•	**Treatment & Pesticide Recommendation** – Provides best pesticide recommendations and organic treatments.
+
+•	**Analysis & Reports in Detail** – Offers disease trend analysis and predictive analytics.
+
+•	**Expert Consultation & Community Support** – Offers a bridge between farmers and agriculture experts.
+
 # Team Members ( SALAAR )
  
 ![image](https://github.com/user-attachments/assets/4fdb3b14-289b-44fb-9ab4-8c117de703a0)
