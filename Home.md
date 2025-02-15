@@ -1,4 +1,6 @@
-Project Description In Word https://github.com/htmw/2025S-SALAAR/blob/main/Project%20Description.docx
+Project Description In Word -> https://github.com/htmw/2025S-SALAAR/blob/main/Project%20Description.docx
+
+Project Description In Pdf -> https://github.com/htmw/2025S-SALAAR/blob/main/Project%20Description.pdf
 # 2025S-SALAAR( plant Leaf disease detection )
 It causes immense losses in agriculture, and the earlier a plant disease is found, the better the chances for minimizing damages. 
 The classical methods of disease detection are usually slow, not effective, and expensive, especially in large-scale farming.
