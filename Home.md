@@ -91,3 +91,10 @@ https://www.microsoft.com/en-us/microsoft-teams/group-chat-software
 
 
 # Retrospective
+https://github.com/htmw/2025S-SALAAR/blob/main/Retrospective-0.pdf
+
+# Team agreement
+https://github.com/htmw/2025S-SALAAR/blob/main/Plant%20Leaf%20Disease%20Detection%20Team%20Agreement.pdf
+
+# Personas
+https://github.com/htmw/2025S-SALAAR/blob/main/Personas.pdf
