@@ -184,7 +184,4 @@ constructing the first user interface for the front end.
 integrating the cloud for scalability.
 
 
-#Personas
-Personas.pdf
-
 
