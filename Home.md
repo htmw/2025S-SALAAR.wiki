@@ -111,28 +111,8 @@ Implementing Agile practices such as pair programming, continuous testing, and f
 Recording and uploading an introductory presentation
 
 
-# 2. Team Members & Roles
 
-Name	Role
-
-Manoj	Scrum Master
-
-Sai Priya	Team Lead - Frontend
-
-Paul	Sr. Frontend Developer
-
-Naga Lakshmi	Jr. Frontend Developer
-
-Arupula Nikitha	Frontend QA
-
-Krishana Kishore	Sr. Backend Developer & Lead
-
-Gopi Krishna	Jr. Backend Developer
-
-Karthik	Backend QA
-
-
-# 3. Key Deliverables
+# 2. Key Deliverables
 
 Project Setup:
 
@@ -168,7 +148,7 @@ Sprint 0 documentation uploaded to Git
 
 The team demonstrated the preliminary project to classmates for a peer-to-peer review and feedback session.
 
-# 4. Difficulties and Solutions
+# 3. Difficulties and Solutions
 
 Problem-Solving Put into practice
 Adoption of Agile is initially challenging. Agile training was given, and expectations were made explicit.
@@ -176,7 +156,7 @@ Delays in setting up the environment Senior developers were assigned to mentor j
 Providing efficient cooperation For openness, a shared Jira board and daily check-ins were used.
 Integration of CI/CD and testing Code reviews and automated testing were first implemented in early 
 
-# 5. Conclusion and Upcoming Actions
+# 4. Conclusion and Upcoming Actions
 Sprint 0 was effective in laying a solid development foundation. Sprint 1's future priorities will be:
 
 constructing the fundamental disease detection machine learning model.
