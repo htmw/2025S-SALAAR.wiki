@@ -1,15 +1,12 @@
 Project Description In Word -> https://github.com/htmw/2025S-SALAAR/blob/main/Project%20Description.docx
 
 Project Description In Pdf -> https://github.com/htmw/2025S-SALAAR/blob/main/Project%20Description.pdf
-# 2025S-SALAAR( plant Leaf disease detection )
-It causes immense losses in agriculture, and the earlier a plant disease is found, the better the chances for minimizing damages. 
-The classical methods of disease detection are usually slow, not effective, and expensive, especially in large-scale farming.
-This area has been evolved with AI: using computer vision and machine learning, the detection of diseases has been done much quicker and more effectively.
-While most ML models, such as K-means and SVM, perform poorly in these complex environments, deep learning methods, especially CNNs, have definitely improved the situation of disease detection by automatically learning image features.
-Apple plants are quite susceptible to many diseases, like scab and rust; hence, early detection is very essential for protection against quality and yield losses. 
-The challenge to detect diseases remains unfruitful due to problems regarding background clutter and variable pattern presentation of diseases. 
+# Phytora -  Pace  University Capstone Project 
+
+# Overview
+Plant diseases cause tremendous loss in agriculture, hence early detection is important. Traditional methods are expensive and labor-intensive, while AI-powered methods using deep learning, especially CNNs, are faster and more accurate diagnosis. Apple trees that are prone to scab and rust diseases must be treated early so as not to lose their yield. However, challenges like background noise and non-homogeneous disease occurrence make detection tricky.
 # Project Features : 
-	Key Plant Leaf Disease Detection App Features:
+Key Plant Leaf Disease Detection App Features:
 
 •	**AI-Driven Disease Detection** – Identifies plant disease using CNN-based deep learning.
 
