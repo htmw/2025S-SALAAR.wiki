@@ -28,42 +28,51 @@ Key Plant Leaf Disease Detection App Features:
 # Languages and Tools
 
 ![image](https://github.com/user-attachments/assets/57525a1a-b830-44c6-bdbf-395a7d92f0b5)
+![image](https://github.com/user-attachments/assets/e81b22c6-4c2a-46e1-bdee-643f47db9317)
+![image](https://github.com/user-attachments/assets/49af1fc2-0205-4f98-9176-ad64ce693dc3)
+![image](https://github.com/user-attachments/assets/6ad34e57-df9a-4214-9fe6-bb97361355e4)
+![image](https://github.com/user-attachments/assets/07c3785a-2453-4c18-847c-3484bbecf481)
+![image](https://github.com/user-attachments/assets/601b054b-fc59-4a47-95be-1fc8a7c8f614)
+![image](https://github.com/user-attachments/assets/cdfc483a-7940-4321-ad84-07f6c4fccda1)
+![image](https://github.com/user-attachments/assets/ef32b5a9-fd71-4a96-a105-4421fe71690a)
+![image](https://github.com/user-attachments/assets/c417d360-074f-483e-95d6-6255525499be)
+![image](https://github.com/user-attachments/assets/3d3ed882-9d78-427a-83ca-85d2984667c4)
 
 https://www.python.org/
 
-![image](https://github.com/user-attachments/assets/e81b22c6-4c2a-46e1-bdee-643f47db9317)
+
 
 https://www.mysql.com/
 
-![image](https://github.com/user-attachments/assets/49af1fc2-0205-4f98-9176-ad64ce693dc3)
+
 
 https://code.visualstudio.com/
 
-![image](https://github.com/user-attachments/assets/6ad34e57-df9a-4214-9fe6-bb97361355e4)
+
 
 https://www.tensorflow.org/
 
-![image](https://github.com/user-attachments/assets/07c3785a-2453-4c18-847c-3484bbecf481)
+
 
 https://scikit-learn.org/stable/
 
-![image](https://github.com/user-attachments/assets/601b054b-fc59-4a47-95be-1fc8a7c8f614)
+
 
 https://streamlit.io/
 
-![image](https://github.com/user-attachments/assets/cdfc483a-7940-4321-ad84-07f6c4fccda1)
+
 
 [https://www.atlassian.com](https://www.atlassian.com/software/jira)
 
-![image](https://github.com/user-attachments/assets/ef32b5a9-fd71-4a96-a105-4421fe71690a)
+
 
 https://www.anaconda.com/
 
-![image](https://github.com/user-attachments/assets/c417d360-074f-483e-95d6-6255525499be)
+
 
 https://github.com/
 
-![image](https://github.com/user-attachments/assets/3d3ed882-9d78-427a-83ca-85d2984667c4)
+
 
 https://www.microsoft.com/en-us/microsoft-teams/group-chat-software
 
