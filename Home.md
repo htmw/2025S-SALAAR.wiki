@@ -89,6 +89,8 @@ https://www.microsoft.com/en-us/microsoft-teams/group-chat-software
 
 1b)Pdf File For Presentation 0 - https://paceuniversity-my.sharepoint.com/:p:/r/personal/mm99806n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7B13D00CC0-A3E2-4BA7-ADFA-15235972C0D2%7D&file=Plant%20leaf%20Disease%20detection%20Using%20CNN%20and%20TensorFlow.pptx&action=edit&mobileredirect=true
 
+
+
 ## Sprint Planning
 # 1. Sprint  0  Goals
 
@@ -181,5 +183,8 @@ constructing the fundamental disease detection machine learning model.
 constructing the first user interface for the front end.
 integrating the cloud for scalability.
 
+
+#Personas
+Personas.pdf
 
 
