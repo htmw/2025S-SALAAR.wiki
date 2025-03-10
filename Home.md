@@ -35,46 +35,43 @@ An overview of how you are going to implement this project goes here
 ### Languages and Tools
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px;">
-    <div>
+    <div style="background: white; padding: 10px; border-radius: 10px;">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original-wordmark.svg" title="Next.js" alt="Next.js" width="120" height="120"/>
-        <p>Next.js</p>
+        <p style="text-align: center; color: white;">Next.js</p>
     </div>
-    <div>
+    <div style="background: white; padding: 10px; border-radius: 10px;">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" title="Node.js" alt="Node.js" width="120" height="120"/>
-        <p>Node.js</p>
+        <p style="text-align: center; color: white;">Node.js</p>
     </div>
-    <div>
+    <div style="background: white; padding: 10px; border-radius: 10px;">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original-wordmark.svg" title="FastAPI" alt="FastAPI" width="120" height="120"/>
-        <p>FastAPI</p>
+        <p style="text-align: center; color: white;">FastAPI</p>
     </div>
-    <div>
+    <div style="background: white; padding: 10px; border-radius: 10px;">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original-wordmark.svg" title="PyTorch" alt="PyTorch" width="120" height="120"/>
-        <p>PyTorch</p>
+        <p style="text-align: center; color: white;">PyTorch</p>
     </div>
-    <div>
+    <div style="background: white; padding: 10px; border-radius: 10px;">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" title="PostgreSQL" alt="PostgreSQL" width="120" height="120"/>
-        <p>PostgreSQL</p>
+        <p style="text-align: center; color: white;">PostgreSQL</p>
     </div>
-    <div>
+    <div style="background: white; padding: 10px; border-radius: 10px;">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain-wordmark.svg" title="Visual Studio Code" alt="VS Code" width="120" height="120"/>
-        <p>Visual Studio Code</p>
+        <p style="text-align: center; color: white;">Visual Studio Code</p>
     </div>
-    <div>
+    <div style="background: white; padding: 10px; border-radius: 10px;">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" title="GitHub" alt="GitHub" width="120" height="120"/>
-        <p>GitHub</p>
+        <p style="text-align: center; color: white;">GitHub</p>
     </div>
-    <div>
+    <div style="background: white; padding: 10px; border-radius: 10px;">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original-wordmark.svg" title="Vercel" alt="Vercel" width="120" height="120"/>
-        <p>Vercel</p>
+        <p style="text-align: center; color: white;">Vercel</p>
     </div>
-    <div>
+    <div style="background: white; padding: 10px; border-radius: 10px;">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>
-        <p>AWS</p>
+        <p style="text-align: center; color: white;">AWS</p>
     </div>
 </div>
-
-
-For icons please refer - https://devicon.dev 
  
 ***
 
