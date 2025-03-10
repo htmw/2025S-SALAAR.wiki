@@ -1,100 +1,133 @@
-Project Description In Word -> https://github.com/htmw/2025S-SALAAR/blob/main/Project%20Description.docx
+# Phytora - Pace University Capstone Project
 
-Project Description In Pdf -> https://github.com/htmw/2025S-SALAAR/blob/main/Project%20Description.pdf
-# Phytora -  Pace  University Capstone Project 
+***
 
-# Overview
-Plant diseases cause tremendous loss in agriculture, hence early detection is important. Traditional methods are expensive and labor-intensive, while AI-powered methods using deep learning, especially CNNs, are faster and more accurate diagnosis. Apple trees that are prone to scab and rust diseases must be treated early so as not to lose their yield. However, challenges like background noise and non-homogeneous disease occurrence make detection tricky.
-# Project Features : 
-Key Plant Leaf Disease Detection App Features:
+## Project Description
 
-•	**AI-Driven Disease Detection** – Identifies plant disease using CNN-based deep learning.
+Phytora is an AI-powered plant disease detection system designed for farmers and agricultural researchers seeking an efficient and cost-effective solution for identifying apple tree diseases like scab and rust early, helping prevent crop loss. Unlike traditional manual inspection methods, our deep learning-based application leverages Convolutional Neural Networks (CNNs) to provide fast, accurate, and automated disease classification while overcoming challenges like background noise and variable disease appearances. Key benefits include early detection to reduce yield loss, cost-effectiveness by eliminating frequent manual inspections, high accuracy through AI and deep learning models, scalability for large farms, and a user-friendly interface that allows farmers to upload images and receive instant results.
 
-•	**Image-Based Real-Time Diagnosis** – Farmers can upload leaf images for real-time disease diagnosis.
+***
 
-•	**Treatment & Pesticide Recommendation** – Provides best pesticide recommendations and organic treatments.
+## Team Members
 
-•	**Analysis & Reports in Detail** – Offers disease trend analysis and predictive analytics.
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td> 
+  </tr>
+</table>
 
-•	**Expert Consultation & Community Support** – Offers a bridge between farmers and agriculture experts.
+***
 
-# Team Members ( SALAAR )
-
-![image](https://github.com/user-attachments/assets/4fdb3b14-289b-44fb-9ab4-8c117de703a0)
-
-![image](https://github.com/user-attachments/assets/c10c37dc-cd15-4b74-9cba-204a75ca09a8)
-
-
-# Languages and Tools
-
-![image](https://github.com/user-attachments/assets/57525a1a-b830-44c6-bdbf-395a7d92f0b5)
-![image](https://github.com/user-attachments/assets/e81b22c6-4c2a-46e1-bdee-643f47db9317)
-![image](https://github.com/user-attachments/assets/49af1fc2-0205-4f98-9176-ad64ce693dc3)
-![image](https://github.com/user-attachments/assets/6ad34e57-df9a-4214-9fe6-bb97361355e4)
-![image](https://github.com/user-attachments/assets/07c3785a-2453-4c18-847c-3484bbecf481)
-![image](https://github.com/user-attachments/assets/601b054b-fc59-4a47-95be-1fc8a7c8f614)
-![image](https://github.com/user-attachments/assets/cdfc483a-7940-4321-ad84-07f6c4fccda1)
-![image](https://github.com/user-attachments/assets/ef32b5a9-fd71-4a96-a105-4421fe71690a)
-![image](https://github.com/user-attachments/assets/c417d360-074f-483e-95d6-6255525499be)
-![image](https://github.com/user-attachments/assets/3d3ed882-9d78-427a-83ca-85d2984667c4)
-
-https://www.python.org/
+## Project Design
 
 
+An overview of how you are going to implement this project goes here
 
-https://www.mysql.com/
+***
 
+### Languages and Tools
 
-
-https://code.visualstudio.com/
-
-
-
-https://www.tensorflow.org/
-
-
-
-https://scikit-learn.org/stable/
-
-
-
-https://streamlit.io/
-
-
-
-[https://www.atlassian.com](https://www.atlassian.com/software/jira)
-
-
-
-https://www.anaconda.com/
-
-
-
-https://github.com/
-
-
-
-https://www.microsoft.com/en-us/microsoft-teams/group-chat-software
-
-
-
-
-
-
-
-# CS691 Deliverables
-## Presentations (Sprint Reviews)
-### Sprint 0
-1a) Video Presentation Deliverable 0 -https://www.youtube.com/watch?v=e1zTK1pQ6UU
-
-1b)Pdf File For Presentation 0 - https://paceuniversity-my.sharepoint.com/:p:/r/personal/mm99806n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7B13D00CC0-A3E2-4BA7-ADFA-15235972C0D2%7D&file=Plant%20leaf%20Disease%20detection%20Using%20CNN%20and%20TensorFlow.pptx&action=edit&mobileredirect=true
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px;">
+    <div>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original-wordmark.svg" title="Next.js" alt="Next.js" width="120" height="120"/>
+        <p>Next.js</p>
+    </div>
+    <div>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" title="Node.js" alt="Node.js" width="120" height="120"/>
+        <p>Node.js</p>
+    </div>
+    <div>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original-wordmark.svg" title="FastAPI" alt="FastAPI" width="120" height="120"/>
+        <p>FastAPI</p>
+    </div>
+    <div>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original-wordmark.svg" title="PyTorch" alt="PyTorch" width="120" height="120"/>
+        <p>PyTorch</p>
+    </div>
+    <div>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" title="PostgreSQL" alt="PostgreSQL" width="120" height="120"/>
+        <p>PostgreSQL</p>
+    </div>
+    <div>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain-wordmark.svg" title="Visual Studio Code" alt="VS Code" width="120" height="120"/>
+        <p>Visual Studio Code</p>
+    </div>
+    <div>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" title="GitHub" alt="GitHub" width="120" height="120"/>
+        <p>GitHub</p>
+    </div>
+    <div>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original-wordmark.svg" title="Vercel" alt="Vercel" width="120" height="120"/>
+        <p>Vercel</p>
+    </div>
+    <div>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>
+        <p>AWS</p>
+    </div>
+</div>
 
 
-# Retrospective
-https://github.com/htmw/2025S-SALAAR/blob/main/Retrospective-0.pdf
+For icons please refer - https://devicon.dev 
+ 
+***
 
-# Team agreement
-https://github.com/htmw/2025S-SALAAR/blob/main/Plant%20Leaf%20Disease%20Detection%20Team%20Agreement.pdf
 
-# Personas
-https://github.com/htmw/2025S-SALAAR/blob/main/Personas.pdf
+## CS691 - Spring 2025 Deliverables
+
+
+### Presentations (Sprint Reviews)
+1. [Watch Deliverable 0 Presentation Video]() 
+<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+
+2. [Watch Deliverable 1 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 1 Presentation Video</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Demo 1]() | <a id="raw-url" href="">Download Demo 2</a>
+<br />2d. [Code]()
+
+
+
+### Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 1 Burndown Chart and Completed Tasks]()
+
+### Team Working Agreement
+
+[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+
+
+***
+
+### Architecture Diagram
+
+[Conceptual Architecture Diagram]()
+<br />[Sequence Diagram]()
+
+***
+
+
+## Additional Project Artifacts
+
+### Product Personas
+[Persona 1]()
+<br/>
+[Persona 2]()
+<br/> 
+[Persona 3]()
+
+
+### User Stories
+
+[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
+
+### Application Test Cases
+[View Test Cases Delivariable 1 PDF]() | <a id="raw-url" href="">Download Test Cases Delivariable 1 as Excel Workbook</a>
