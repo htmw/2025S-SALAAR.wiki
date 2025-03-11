@@ -138,20 +138,20 @@ An overview of how you are going to implement this project goes here
 <br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 1 Presentation Video</a>
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%201.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%201.ppt">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1]() | <a id="raw-url" href="">Download Demo 2</a>
-<br />2d. [Code for Deliverable 1]()
+<br />2d. [Code for Deliverable 1](https://github.com/htmw/2025S-SALAAR/tree/main/Code)
 
 
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Burndown Chart and Completed Tasks]()
+1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2025S-SALAAR/blob/main/Images/burndown%20sprint%201.png)
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Team%20Working%20Agreement%20%E2%80%93%20Phytora.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Team%20Working%20Agreement%20%E2%80%93%20Phytora.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
@@ -171,17 +171,17 @@ An overview of how you are going to implement this project goes here
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2025S-SALAAR/blob/main/Images/john.png)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2025S-SALAAR/blob/main/Images/emmy.png)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2025S-SALAAR/blob/main/Images/michael.png)
 
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Images/User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Images/User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
 
 ### Application Test Cases
-[View Test Cases Delivariable 1 PDF]() | <a id="raw-url" href="">Download Test Cases Delivariable 1 as Excel Workbook</a>
+[View Test Cases Delivariable 1 PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Test%20Case%20Del%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Test%20Case%20Del%201.xlsx">Download Test Cases Delivariable 1 as Excel Workbook</a>
