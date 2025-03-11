@@ -12,16 +12,61 @@ Phytora is an AI-powered plant disease detection system designed for farmers and
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Gopi.jpeg?raw=true" width="250"><br />
+      <b>Gopi Krishna Bhookya</b><br />
+      Backend Developer<br />
+      gb42904n@pace.edu
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Saipriya.jpeg?raw=true" width="250"><br />
+      <b>Saipriya Rampudi</b><br />
+      Frontend Developer<br />
+      sr14460n@pace.edu
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Krthik.jpeg?raw=true" width="250"><br />
+      <b>Naga Karthik Potru</b><br />
+      Machine Learning Engineer<br />
+      np98187n@pace.edu
+    </td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td> 
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Manoj.jpeg?raw=true" width="250"><br />
+      <b>Manoj Kumar Reddy Mule</b><br />
+      Machine Learning Engineer<br />
+      mm99806n@pace.edu
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Nikitha.jpeg?raw=true" width="250"><br />
+      <b>Nikitha Arpula</b><br />
+      Backend Developer & QA<br />
+      na00643n@pace.edu
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Kishore.jpeg?raw=true" width="250"><br />
+      <b>Krishna Kishore Varma Kalidindi</b><br />
+      Backend Developer<br />
+      kk87857n@pace.edu
+    </td> 
+  </tr>
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Nagalakshmi.jpeg?raw=true" width="250"><br />
+      <b>Nagalakshmi Narra</b><br />
+      Frontend Developer<br />
+      nn99484n@pace.edu
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025S-SALAAR/blob/main/Images/TeamMembers/Paul.jpeg?raw=true" width="250"><br />
+      <b>Paul Morales</b><br />
+      Frontend Developer<br />
+      pm15633n@pace.edu
+    </td>
   </tr>
 </table>
+
 
 ***
 
@@ -89,7 +134,7 @@ An overview of how you are going to implement this project goes here
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1]() | <a id="raw-url" href="">Download Demo 2</a>
-<br />2d. [Code]()
+<br />2d. [Code for Deliverable 1]()
 
 
 
