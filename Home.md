@@ -104,10 +104,14 @@ An overview of how you are going to implement this project goes here
 
 ***
 
-### Architecture Diagram
+### Diagrams
 
-[Conceptual Architecture Diagram]()
+[Conceptual Architecture Diagram](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Architecture%20Diagram.png)
 <br />[Sequence Diagram](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Sequence%20Diagram.png)
+<br />[Class Diagram](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Class%20Diagram.png)
+<br />[Context Diagram](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Context%20Diagram.png)
+<br />[ER Diagram](https://github.com/htmw/2025S-SALAAR/blob/main/Images/ER%20Diagram.png)
+<br />[State Diagram](https://github.com/htmw/2025S-SALAAR/blob/main/Images/State%20Diagram.png)
 
 ***
 
