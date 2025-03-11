@@ -5,7 +5,8 @@
 ## Project Description
 
 Phytora is an AI-powered plant disease detection system designed for farmers and agricultural researchers seeking an efficient and cost-effective solution for identifying apple tree diseases like scab and rust early, helping prevent crop loss. Unlike traditional manual inspection methods, our deep learning-based application leverages Convolutional Neural Networks (CNNs) to provide fast, accurate, and automated disease classification while overcoming challenges like background noise and variable disease appearances. Key benefits include early detection to reduce yield loss, cost-effectiveness by eliminating frequent manual inspections, high accuracy through AI and deep learning models, scalability for large farms, and a user-friendly interface that allows farmers to upload images and receive instant results.
-[View Project Description as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Project%20Description%20Salaar.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Images/Project%20Description%20Salaar.docx">Download Project Description</a>
+
+<br />[View Project Description as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Project%20Description%20Salaar.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Images/Project%20Description%20Salaar.docx">Download Project Description</a>
 
 ***
 
