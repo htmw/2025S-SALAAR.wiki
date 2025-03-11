@@ -135,9 +135,9 @@ An overview of how you are going to implement this project goes here
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
-<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=e1zTK1pQ6UU) | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Plant%20leaf%20Disease%20detection%20Using%20CNN%20and%20TensorFlow.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Images/Plant%20leaf%20Disease%20detection%20Using%20CNN%20and%20TensorFlow.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=1eUxVWn2yVQ) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Sprint%201%20Video.mp4">Download Deliverable 1 Presentation Video</a>
 <br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%201.pdf)
