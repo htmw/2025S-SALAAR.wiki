@@ -5,6 +5,7 @@
 ## Project Description
 
 Phytora is an AI-powered plant disease detection system designed for farmers and agricultural researchers seeking an efficient and cost-effective solution for identifying apple tree diseases like scab and rust early, helping prevent crop loss. Unlike traditional manual inspection methods, our deep learning-based application leverages Convolutional Neural Networks (CNNs) to provide fast, accurate, and automated disease classification while overcoming challenges like background noise and variable disease appearances. Key benefits include early detection to reduce yield loss, cost-effectiveness by eliminating frequent manual inspections, high accuracy through AI and deep learning models, scalability for large farms, and a user-friendly interface that allows farmers to upload images and receive instant results.
+[View Project Description as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Project%20Description%20Salaar.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Images/Project%20Description%20Salaar.docx">Download Project Description</a>
 
 ***
 
@@ -133,17 +134,19 @@ An overview of how you are going to implement this project goes here
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video]() | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Sprint%201%20Video.mp4">Download Deliverable 0 Presentation Video</a>
+1. [Watch Deliverable 0 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
 <br />1a. [View Deliverable 0 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=1eUxVWn2yVQ) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Sprint%201%20Video.mp4">Download Deliverable 1 Presentation Video</a>
 <br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%201.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%201.ppt">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 1]() | <a id="raw-url" href="">Download Demo 1</a>
+<br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=bVo3QdN4k2g) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/MVP%20DEMO.mp4">Download Demo 1</a>
 <br />2d. [Code for Deliverable 1](https://github.com/htmw/2025S-SALAAR/tree/main/Code)
 
 ### Retrospective
+1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=yB7aGv6WaNU) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Retrospective%200.mp4">Download Deliverable 0 Retrospective Video</a>
+
 2. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=si56iMvv6TM) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Retrospective%20Sprint%201.mp4">Download Deliverable 1 Retrospective Video</a>
 
 ### Sprint Burndown Charts and Completed Tasks
