@@ -107,7 +107,7 @@ An overview of how you are going to implement this project goes here
 ### Architecture Diagram
 
 [Conceptual Architecture Diagram]()
-<br />[Sequence Diagram]()
+<br />[Sequence Diagram](https://github.com/htmw/2025S-SALAAR/blob/main/Images/Sequence%20Diagram.png)
 
 ***
 
