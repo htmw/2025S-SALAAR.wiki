@@ -145,14 +145,25 @@ An overview of how you are going to implement this project goes here
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=bVo3QdN4k2g) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/MVP%20DEMO.mp4">Download Demo 1</a>
 <br />2d. [Code for Deliverable 1](https://github.com/htmw/2025S-SALAAR/tree/main/Code)
 
+3. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=1eUxVWn2yVQ) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Sprint%201%20Video.mp4">Download Deliverable 2 Presentation Video</a>
+<br />3a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%201.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%201.ppt">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />3c. [Watch Demo 1](https://www.youtube.com/watch?v=bVo3QdN4k2g) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/MVP%20DEMO.mp4">Download Demo 2</a>
+<br />3d. [Code for Deliverable 2](https://github.com/htmw/2025S-SALAAR/tree/main/Code)
+
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=yB7aGv6WaNU) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Retrospective%200.mp4">Download Deliverable 0 Retrospective Video</a>
 
 2. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=si56iMvv6TM) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Retrospective%20Sprint%201.mp4">Download Deliverable 1 Retrospective Video</a>
 
+3. [Watch Deliverable 2 Retrospective Video](https://www.youtube.com/watch?v=si56iMvv6TM) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Retrospective%20Sprint%201.mp4">Download Deliverable 2 Retrospective Video</a>
+
+
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2025S-SALAAR/blob/main/Images/burndown%20sprint%201.png)
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2025S-SALAAR/blob/main/Images/burndown%20sprint%201.png)
+
 
 ### Team Working Agreement
 
@@ -190,3 +201,5 @@ An overview of how you are going to implement this project goes here
 
 ### Application Test Cases
 [View Test Cases Delivariable 1 PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Test%20Case%20Del%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Test%20Case%20Del%201.xlsx">Download Test Cases Delivariable 1 as Excel Workbook</a>
+
+[View Test Cases Delivariable 2 PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Test%20Case%20Del%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Test%20Case%20Del%201.xlsx">Download Test Cases Delivariable 2 as Excel Workbook</a>
