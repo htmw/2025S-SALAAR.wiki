@@ -165,7 +165,7 @@ An overview of how you are going to implement this project goes here
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2025S-SALAAR/blob/main/Images/burndown%20sprint%201.png)
-2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2025S-SALAAR/blob/main/burndown%20chart%202.png)
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2025S-SALAAR/blob/main/burndown%20chart%202.jpg)
 
 
 ### Team Working Agreement
