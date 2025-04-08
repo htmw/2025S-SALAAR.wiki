@@ -156,7 +156,7 @@ An overview of how you are going to implement this project goes here
 
 2. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=si56iMvv6TM) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Retrospective%20Sprint%201.mp4">Download Deliverable 1 Retrospective Video</a>
 
-3. [Watch Deliverable 2 Retrospective Video](https://www.youtube.com/watch?v=si56iMvv6TM) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Retrospective%20Sprint%201.mp4">Download Deliverable 2 Retrospective Video</a>
+3. [Watch Deliverable 2 Retrospective Video](https://youtu.be/uqU-z3qOuwI) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Retrospective%20Sprint%201.mp4">Download Deliverable 2 Retrospective Video</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks
