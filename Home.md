@@ -132,16 +132,16 @@ An overview of how you are going to implement this project goes here
 
 ## Application Manual
 
-User Manual
+### User Manual
 [View User Manual as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/User%20Manual%20for%20Phytora.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2025S-SALAAR/blob/main/User%20Manual%20for%20Phytora.docx)
 
-Deployment Manual
+### Deployment Manual
 [View Deployment Manual as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Deployment%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Deployment%20Manual.docx)
 
-API Documentation
+### API Documentation
 [View API Documentation as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20API%20Documentation.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20API%20Documentation.docx)
 
-Technical Paper
+### Technical Paper
 [Read Technical Paper]() | [Download Technical Paper]()
 
 
