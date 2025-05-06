@@ -142,7 +142,7 @@ An overview of how you are going to implement this project goes here
 [View API Documentation as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20API%20Documentation.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20API%20Documentation.docx)
 
 ### Technical Paper
-[Read Technical Paper]() | [Download Technical Paper]()
+[Read Technical Paper](https://github.com/htmw/2025S-SALAAR/blob/main/Technical%20Paper.pdf) | [Download Technical Paper](https://github.com/htmw/2025S-SALAAR/blob/main/Technical%20Paper.docx)
 
 
 ## CS691 - Spring 2025 Deliverables
@@ -178,7 +178,7 @@ An overview of how you are going to implement this project goes here
 
 3. [Watch Deliverable 2 Retrospective Video](https://youtu.be/uqU-z3qOuwI) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/retrospective%202.mp4">Download Deliverable 2 Retrospective Video</a>
 
-4. [Watch Deliverable 3 Retrospective Video](https://www.youtube.com/watch?v=IgkT8f4HQAs) | <a id="raw-url" href="">Download Deliverable 3 Retrospective Video</a>
+4. [Watch Deliverable 3 Retrospective Video](https://www.youtube.com/watch?v=IgkT8f4HQAs) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Team%20Salaar%20-%20Retrospective%203.mp4">Download Deliverable 3 Retrospective Video</a>
 
 ### Sprint Planning
 [Watch Sprint 3 Planning Video](https://youtu.be/CNFK7zVkiIM?si=dz1DXWWFatDdLA2c) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/sprint%20planning.mp4">Download Sprint 3 Planning Video</a>
