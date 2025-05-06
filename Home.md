@@ -165,10 +165,10 @@ An overview of how you are going to implement this project goes here
 <br />3c. [Watch Demo 2](https://youtu.be/cPK8_TPhedo) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/demo%202.mp4">Download Demo 2</a>
 <br />3d. [Code for Deliverable 2](https://github.com/htmw/2025S-SALAAR/tree/main/Code)
 
-4. [Watch Deliverable 3 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 3 Presentation Video</a>
+4. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=nSrrvfwMuP0) | <a id="raw-url" href="">Download Deliverable 3 Presentation Video</a>
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br />3c. [Watch Demo 3]() | <a id="raw-url" href="">Download Demo 3</a>
+<br />3c. [Watch Demo 3](https://www.youtube.com/watch?v=OAgbRmUT8XA) | <a id="raw-url" href="">Download Demo 3</a>
 <br />3d. [Code for Deliverable 3](https://github.com/htmw/2025S-SALAAR/tree/main/Code)
 
 ### Retrospective
@@ -178,13 +178,10 @@ An overview of how you are going to implement this project goes here
 
 3. [Watch Deliverable 2 Retrospective Video](https://youtu.be/uqU-z3qOuwI) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/retrospective%202.mp4">Download Deliverable 2 Retrospective Video</a>
 
-4. [Watch Deliverable 3 Retrospective Video](https://youtu.be/uqU-z3qOuwI) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/retrospective%202.mp4">Download Deliverable 3 Retrospective Video</a>
+4. [Watch Deliverable 3 Retrospective Video](https://www.youtube.com/watch?v=IgkT8f4HQAs) | <a id="raw-url" href="">Download Deliverable 3 Retrospective Video</a>
 
 ### Sprint Planning
-[Watch Sprint 2 Planning Video](https://youtu.be/CNFK7zVkiIM?si=dz1DXWWFatDdLA2c) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/sprint%20planning.mp4">Download Sprint 2 Planning Video</a>
-
 [Watch Sprint 3 Planning Video](https://youtu.be/CNFK7zVkiIM?si=dz1DXWWFatDdLA2c) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/sprint%20planning.mp4">Download Sprint 3 Planning Video</a>
-
 
 ### Sprint Burndown Charts and Completed Tasks
 
