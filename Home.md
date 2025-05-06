@@ -168,7 +168,7 @@ An overview of how you are going to implement this project goes here
 4. [Watch Deliverable 3 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 3 Presentation Video</a>
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br />3c. [Watch Demo 2]() | <a id="raw-url" href="">Download Demo 3</a>
+<br />3c. [Watch Demo 3]() | <a id="raw-url" href="">Download Demo 3</a>
 <br />3d. [Code for Deliverable 3](https://github.com/htmw/2025S-SALAAR/tree/main/Code)
 
 ### Retrospective
