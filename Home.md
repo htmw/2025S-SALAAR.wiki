@@ -129,6 +129,8 @@ An overview of how you are going to implement this project goes here
 
  
 ***
+## Application Demo
+[Final Application Demo](https://www.youtube.com/watch?v=OAgbRmUT8XA) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/demo%203.mp4">Final Application Demo</a>
 
 ## Application Manual
 
@@ -168,7 +170,7 @@ An overview of how you are going to implement this project goes here
 4. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=nSrrvfwMuP0) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Team%20Salaar%20-%20Sprint%203%20deliverable.mp4">Download Deliverable 3 Presentation Video</a>
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%203.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br />3c. [Watch Demo 3](https://www.youtube.com/watch?v=OAgbRmUT8XA) | <a id="raw-url" href="">Download Demo 3</a>
+<br />3c. [Watch Demo 3](https://www.youtube.com/watch?v=OAgbRmUT8XA) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/demo%203.mp4">Download Demo 3</a>
 <br />3d. [Code for Deliverable 3](https://github.com/htmw/2025S-SALAAR/tree/main/Code)
 
 ### Retrospective
