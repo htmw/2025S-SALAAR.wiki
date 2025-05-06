@@ -166,8 +166,8 @@ An overview of how you are going to implement this project goes here
 <br />3d. [Code for Deliverable 2](https://github.com/htmw/2025S-SALAAR/tree/main/Code)
 
 4. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=nSrrvfwMuP0) | <a id="raw-url" href="">Download Deliverable 3 Presentation Video</a>
-<br />3a. [View Deliverable 3 Presentation Slides as PDF]()
-<br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%203.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Phytora%20Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [Watch Demo 3](https://www.youtube.com/watch?v=OAgbRmUT8XA) | <a id="raw-url" href="">Download Demo 3</a>
 <br />3d. [Code for Deliverable 3](https://github.com/htmw/2025S-SALAAR/tree/main/Code)
 
@@ -187,7 +187,7 @@ An overview of how you are going to implement this project goes here
 
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2025S-SALAAR/blob/main/Images/burndown%20sprint%201.png)
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2025S-SALAAR/blob/main/burndown%20chart%202.jpg)
-3. [Sprint 3 Burndown Chart and Completed Tasks]()
+3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/2025S-SALAAR/blob/main/burndown%20chart%203.png)
 
 
 ### Team Working Agreement
@@ -229,4 +229,4 @@ An overview of how you are going to implement this project goes here
 
 [View Test Cases Delivariable 2 PDF](https://github.com/htmw/2025S-SALAAR/blob/main/TestCase%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/TestCase%202.xlsx">Download Test Cases Delivariable 2 as Excel Workbook</a>
 
-[View Test Cases Delivariable 3 PDF](https://github.com/htmw/2025S-SALAAR/blob/main/TestCase%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/TestCase%202.xlsx">Download Test Cases Delivariable 3 as Excel Workbook</a>
+[View Test Cases Delivariable 3 PDF](https://github.com/htmw/2025S-SALAAR/blob/main/Test%20case%20Sprint%203.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-SALAAR/blob/main/Test%20case%20Sprint%203.xlsx">Download Test Cases Delivariable 3 as Excel Workbook</a>
